@@ -33,7 +33,8 @@ h2{font-size:clamp(1.85rem,4vw,3rem);letter-spacing:-.04em;margin-bottom:1.25rem
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .download-grid{grid-template-columns:repeat(2,1fr)}
 .download-grid article{display:flex;flex-direction:column;align-items:flex-start}
-.download-grid p{flex:1}
+.download-grid ul{margin:0;padding-inline-start:1.25rem;color:#becbd5;line-height:1.65}
+.download-grid p+ul,.download-grid li+li{margin-top:.4rem}
 .community{color:var(--community)}
 .edition-link{margin-top:.75rem}
 article,.requirements{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:1.25rem}
